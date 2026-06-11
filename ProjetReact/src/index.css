@@ -1,0 +1,26 @@
+html {
+  scroll-behavior: smooth;
+}
+
+@import "tailwindcss";
+
+@theme {
+  /* Couleurs principales KRAK */
+  --color-krak-teal: #2bc299;
+  --color-krak-blue: #2eb8d5;
+  --color-krak-dark: #131b26;
+  --color-krak-text: #475569;
+  --color-krak-light: #f8fafc;
+  
+  /* Dégradé personnalisé pour les boutons */
+  --background-image-gradient-krak: linear-gradient(to right, #2eb8d5, #2bc299);
+  
+  /* Typographie (ajoutez le lien Google Fonts dans votre index.html) */
+  --font-sans: 'Nunito', 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: var(--color-krak-light);
+  color: var(--color-krak-text);
+  font-family: var(--font-sans);
+}
